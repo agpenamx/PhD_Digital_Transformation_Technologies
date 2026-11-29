@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-29",
+  "read_only": true,
+  "targets": [
+    {
+      "id": "xai-support",
+      "official_url": "https://x.ai/contact",
+      "category": "developer-product-support",
+      "routing": "support@x.ai",
+      "next": "targeted_followup_draft"
+    },
+    {
+      "id": "xai-safety",
+      "official_url": "https://x.ai/safety",
+      "category": "reproducible_model_safety_incident",
+      "routing": "safety@x.ai",
+      "next": "hold_general_research"
+    },
+    {
+      "id": "xai-partnership",
+      "official_url": "https://x.ai/contact",
+      "category": "research_or_enterprise_pathway",
+      "routing": "official_contact_sales",
+      "next": "manual_review"
+    },
+    {
+      "id": "apple-research",
+      "official_url": "https://machinelearning.apple.com/work-with-us",
+      "category": "research-careers",
+      "routing": "official_website",
+      "next": "research_application_routing"
+    },
+    {
+      "id": "apple-scholars",
+      "official_url": "https://machinelearning.apple.com/updates/apple-scholars-aiml-2026",
+      "category": "university_nomination",
+      "routing": "program_page",
+      "next": "do_not_duplicate_recent_prior_correspondence"
+    },
+    {
+      "id": "lucy-thomas",
+      "official_url": "https://www.lucythomasmusic.com/contact/",
+      "category": "music-permission_and_voluntary_study",
+      "routing": "official_form",
+      "next": "hold_prior_contact_repetition"
+    },
+    {
+      "id": "angela-aguilar",
+      "official_url": "https://www.angelaaguilaroficial.com/contacto.html",
+      "category": "artist_management_booking",
+      "routing": "booking_only",
+      "next": "not_research_intake"
+    },
+    {
+      "id": "becky-g",
+      "official_url": "https://www.iambeckyg.com/",
+      "category": "artist",
+      "routing": "website_only",
+      "next": "verify_rights_contact"
+    },
+    {
+      "id": "elon-musk",
+      "official_url": null,
+      "category": "individual_executive",
+      "routing": "NOT_AVAILABLE",
+      "next": "do_not_invent_private_contact"
+    },
+    {
+      "id": "spacex-protected-ip",
+      "official_url": "https://www.spacex.com/trademark",
+      "category": "unsolicited_idea_prohibition",
+      "routing": "do_not_submit",
+      "next": "hold"
+    }
+  ]
+}
