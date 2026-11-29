@@ -1,0 +1,84 @@
+{
+  "version": "0.1.0",
+  "date": "2026-11-29",
+  "deployment": "specifications_only_no_autonomous_execution",
+  "coverage": [
+    "JARVIS Gray Box",
+    "GNA-01..08 genomics",
+    "LNG-01..04 linguistics",
+    "AI",
+    "AGI research",
+    "hypothetical ASI",
+    "civil space safety",
+    "interfaith comparative research"
+  ],
+  "agents": [
+    {
+      "id": "SUP-01",
+      "scope": "Human stewardship and voluntary consent",
+      "active": false
+    },
+    {
+      "id": "SUP-02",
+      "scope": "Budget and zero-cost safeguards",
+      "active": false
+    },
+    {
+      "id": "SUP-03",
+      "scope": "Claim evidence and provenance",
+      "active": false
+    },
+    {
+      "id": "SUP-04",
+      "scope": "Current AI safety evaluation",
+      "active": false
+    },
+    {
+      "id": "SUP-05",
+      "scope": "AGI capability-assurance research",
+      "active": false
+    },
+    {
+      "id": "SUP-06",
+      "scope": "ASI hypothetical scenario governance",
+      "active": false
+    },
+    {
+      "id": "SUP-07",
+      "scope": "Civil space mission assurance",
+      "active": false
+    },
+    {
+      "id": "SUP-08",
+      "scope": "Privacy and genomic bioethics",
+      "active": false
+    },
+    {
+      "id": "SUP-09",
+      "scope": "Intellectual property and rights",
+      "active": false
+    },
+    {
+      "id": "SUP-10",
+      "scope": "Multilingual and verbatim fidelity",
+      "active": false
+    },
+    {
+      "id": "SUP-11",
+      "scope": "Outreach channels and delivery receipts",
+      "active": false
+    },
+    {
+      "id": "SUP-12",
+      "scope": "Independent adversarial review",
+      "active": false
+    }
+  ],
+  "human_approval": "A2A-16: recipient, final message, all attachments and data scope must be approved",
+  "restrictions": [
+    "no proprietary submissions to SpaceX",
+    "no personal medical/genomic/financial disclosure",
+    "no unverified threat claims",
+    "no unauthorized sending or new paid service"
+  ]
+}
