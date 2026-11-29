@@ -1,0 +1,56 @@
+[
+  {
+    "task_id": "LI-T01",
+    "cadence": "once",
+    "priority": "P0",
+    "task": "Confirm the user's actual LinkedIn profile URL in connected or authenticated view",
+    "deliverable": "verified profile URL or NOT AVAILABLE",
+    "approval": "required",
+    "status": "DEFINED_NOT_SCHEDULED"
+  },
+  {
+    "task_id": "LI-T02",
+    "cadence": "weekly",
+    "priority": "P1",
+    "task": "Research 5 relevant xAI/AI safety/industrial AI roles or researchers from official public sources",
+    "deliverable": "source-linked shortlist with evidence dates; avoid scraped profiles",
+    "approval": "required for outreach",
+    "status": "DEFINED_NOT_SCHEDULED"
+  },
+  {
+    "task_id": "LI-T03",
+    "cadence": "weekly",
+    "priority": "P1",
+    "task": "Draft one original technical post or research memo from verified JARVIS tests",
+    "deliverable": "post draft, evidence links, counterclaim audit",
+    "approval": "required before publishing",
+    "status": "DEFINED_NOT_SCHEDULED"
+  },
+  {
+    "task_id": "LI-T04",
+    "cadence": "weekly",
+    "priority": "P1",
+    "task": "Write up to 3 personalized non-pressuring connection notes for independently verified professionals",
+    "deliverable": "draft-only; avoid repeated messages and executives without contact context",
+    "approval": "required before send",
+    "status": "DEFINED_NOT_SCHEDULED"
+  },
+  {
+    "task_id": "LI-T05",
+    "cadence": "weekly",
+    "priority": "P1",
+    "task": "Check Gmail/other connected sources for authorized recipient replies or bounces only, without posting back",
+    "deliverable": "private status report, don't disclose message recipients",
+    "approval": "required for next outreach action",
+    "status": "DEFINED_NOT_SCHEDULED"
+  },
+  {
+    "task_id": "LI-T06",
+    "cadence": "monthly",
+    "priority": "P2",
+    "task": "Review results, response rates, networking relevance, applications and zero-spend guardrail",
+    "deliverable": "privacy-preserving KPI report; no guessed reach/impressions",
+    "approval": "user reviews",
+    "status": "DEFINED_NOT_SCHEDULED"
+  }
+]
