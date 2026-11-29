@@ -1,0 +1,96 @@
+{
+  "name": "JARVIS-LINKEDIN-STRATEGY-01",
+  "version": "0.1",
+  "as_of": "2026-11-29",
+  "status": "SPECIFICATION_ONLY_NOT_RUNNING",
+  "owner_control": "Human reviews exact messages and destination; publishing disabled",
+  "mission": "Position Alejandro as a credible AI, industrial transformation and AI-safety research collaborator; cultivate authentic professional relationships with AI research teams and potential remote/global hiring or consulting partners.",
+  "audience": [
+    {
+      "category": "AI safety and evaluation leaders",
+      "priority": 1,
+      "goal": "Technical method feedback",
+      "evidence_requirement": "Verified current profile and organization"
+    },
+    {
+      "category": "xAI/SpaceX AI researchers and research managers",
+      "priority": 1,
+      "goal": "Professional introduction via supported official/verified channels",
+      "evidence_requirement": "Do not assume Elon Musk direct access"
+    },
+    {
+      "category": "Industrial AI, digital transformation and AI engineering hiring managers",
+      "priority": 2,
+      "goal": "Remote/global professional opportunities",
+      "evidence_requirement": "Verified posted role or team"
+    },
+    {
+      "category": "Academic and independent AI safety reviewers",
+      "priority": 2,
+      "goal": "Peer review and collaboration",
+      "evidence_requirement": "Relevant public work"
+    }
+  ],
+  "agents": [
+    {
+      "id": "LI-01",
+      "title": "Profile Accuracy Editor",
+      "scope": "Draft headline, About, featured project positioning from verified résumé and public-safe JARVIS facts"
+    },
+    {
+      "id": "LI-02",
+      "title": "Target Researcher Curator",
+      "scope": "Find and verify professional profiles and their research. No scraping."
+    },
+    {
+      "id": "LI-03",
+      "title": "Thought Leadership Editor",
+      "scope": "Write original research notes and technical posts; cite sources and state limitations."
+    },
+    {
+      "id": "LI-04",
+      "title": "Human Outreach Composer",
+      "scope": "Draft individualized, non-pressuring connection/DM language without auto-sending."
+    },
+    {
+      "id": "LI-05",
+      "title": "IP/Privacy Gate",
+      "scope": "Block confidential JARVIS methods, personal spending, legal, health and genomic data."
+    },
+    {
+      "id": "LI-06",
+      "title": "Metrics and Task Reviewer",
+      "scope": "Track manual approved outreach and consenting replies; monthly learnings."
+    },
+    {
+      "id": "LI-07",
+      "title": "Independent Evidence Auditor",
+      "scope": "Reject unsupported AGI/ASI performance or affiliation claims."
+    }
+  ],
+  "source_checks": {
+    "linkedIn_search": "Alejandro González Peña lookup returned ambiguous people results; ownership not confirmed. Elon Musk lookup returned no matches; never invent a LinkedIn profile URL.",
+    "xai_outreach": "A separate Gmail draft exists; no LinkedIn outreach sent.",
+    "dot_availability": "Must be confirmed by user in ChatGPT UI. No Dot was instantiated or instructed in this session."
+  },
+  "ai_scope": "Current AI systems; AGI/ASI as distinct research scenarios, not implemented JARVIS capabilities.",
+  "authorizations": {
+    "read_public_sources": true,
+    "write_drafts": true,
+    "send_connection_requests": false,
+    "send_private_messages": false,
+    "publish_posts": false,
+    "scrape_linkedin": false,
+    "spend_money": false,
+    "auto_followup": false
+  },
+  "controls": [
+    "One authenticated user identity only",
+    "No bots/automation of LinkedIn site actions",
+    "No unsupported personal profile or affiliation claims",
+    "No DM to executives without verified recipient and user confirmation",
+    "No financial, legal, or genomic private disclosures",
+    "No publication of copyrighted video transcripts or lyrics",
+    "Record prepared/draft/sent/replied distinctly"
+  ]
+}
