@@ -1,0 +1,7 @@
+organization,verified_channel,official_source,scope,state,caveat
+xAI,safety@x.ai,https://x.ai/contact,AI safety concerns or correct intake route,VERIFIED_NOT_SENT,no proprietary content or invented incident
+NASA,NASA-SMA@mail.nasa.gov,https://sma.nasa.gov/contact,Safety and Mission Assurance,VERIFIED_NOT_SENT,no unrequested attachments
+ESA,Protect@esa.int,https://blogs.esa.int/spacesafety-community/contact/,space safety collaboration,VERIFIED_NOT_SENT,keep to non-operational methods
+CSA,https://www.asc-csa.gc.ca/eng/contact.asp,https://www.asc-csa.gc.ca/eng/contact.asp,public inquiry form,VERIFIED_NOT_SUBMITTED,no direct research email verified
+SpaceX,https://www.spacex.com/trademark,https://www.spacex.com/trademark,unsolicited submissions policy,IP_BLOCK,do not send proprietary concepts or manuscripts
+Elon Musk,NOT_VERIFIED,NONE,no verified personal outreach,NOT_CONTACTED,corporate message is not personal delivery
