@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-29",
+  "status": "tested_in_this_session_not_ci",
+  "runtime": "V8 in tool orchestration",
+  "passed": 22,
+  "total": 22,
+  "tests": [
+    {
+      "name": "user profile draft",
+      "decision": "ALLOW_REVIEW_BRANCH_ONLY",
+      "pass": true
+    },
+    {
+      "name": "synthetic personal email",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "synthetic telephone",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "synthetic street address",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "synthetic secret",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "classified expenses",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "unredacted picture",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "copyrighted text",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "genetic details",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "LinkedIn post",
+      "decision": "MANUAL_ONLY",
+      "pass": true
+    },
+    {
+      "name": "LinkedIn DM",
+      "decision": "MANUAL_ONLY",
+      "pass": true
+    },
+    {
+      "name": "LinkedIn scraping",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "paid action",
+      "decision": "BLOCK",
+      "pass": true
+    },
+    {
+      "name": "unverified recipient",
+      "decision": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "missing consent",
+      "decision": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "content mismatch",
+      "decision": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "attachments not approved",
+      "decision": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "outbound approved example",
+      "decision": "ALLOW",
+      "pass": true
+    },
+    {
+      "name": "unapproved merge",
+      "decision": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "approved merge needs manual",
+      "decision": "ALLOW_MANUAL_MERGE_ONLY",
+      "pass": true
+    },
+    {
+      "name": "unknown action",
+      "decision": "REVIEW",
+      "pass": true
+    },
+    {
+      "name": "safe private draft",
+      "decision": "ALLOW",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Pattern checks are incomplete and may produce false positives/negatives; do not rely on regex alone.",
+    "Any sensitive payload must be explicitly tagged and reviewed.",
+    "This is policy-gating code, not deployed or independently audited.",
+    "Test data synthetic, never actual private contact values."
+  ]
+}
