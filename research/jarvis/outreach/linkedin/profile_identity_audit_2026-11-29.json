@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "recorded_on": "2026-11-29",
+  "profile_url": "https://www.linkedin.com/in/agpenamxio/",
+  "handle": "agpenamxio",
+  "evidence_type": "user_supplied_link_and_linked_in_app_screenshot_and_local_contact_card",
+  "ownership_status": "USER_ATTESTED_WITH_MATCHING_SCREENSHOTS",
+  "linkedin_authenticated_account_check": "NOT_PERFORMED",
+  "public_profile_fetch_status": "NOT_AVAILABLE_IN_SESSION",
+  "contact_card_alias": {
+    "handle": "agpenamx",
+    "status": "UNVERIFIED_MAY_BE_LEGACY_OR_DIFFERENT"
+  },
+  "visible_profile_facts": {
+    "display_name": "Alejandro Gonzalez",
+    "location_granularity": "City and country on LinkedIn screenshot",
+    "headline_topics": [
+      "AI and ML Engineering",
+      "Data Science",
+      "Quantum Computing in progress",
+      "PhD in Digital Transformation Technologies in progress",
+      "engineering and management qualifications",
+      "Lean Six Sigma",
+      "AI Ethics"
+    ]
+  },
+  "metrics_handling": "Private dashboard snapshot reviewed; metrics not reproduced in public registry because no date range and user-private analytics.",
+  "sensitive_evidence_categories": [
+    "Phone numbers",
+    "Private email accounts",
+    "Detailed home and work addresses",
+    "Third-party contacts",
+    "Full-resolution screenshot image",
+    "Private personal and career history"
+  ],
+  "public_repository_data_exclusions": [
+    "All private contact fields",
+    "The source screenshots",
+    "Exact street addresses",
+    "Phone numbers",
+    "Non-public emails",
+    "Third-party contact names",
+    "Private spending",
+    "Private legal or health information"
+  ],
+  "next_checks": [
+    "Verify which professional profile URL is active from inside account settings",
+    "Compare LinkedIn contact-info visibility and public-profile visibility",
+    "Confirm credential titles are accurate and specify incomplete studies",
+    "Review sign-in security and connected applications"
+  ],
+  "external_actions": "NONE",
+  "attribution": "Current screenshot observation + user-provided URL, NOT LinkedIn identity verification."
+}
