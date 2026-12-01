@@ -1,0 +1,53 @@
+{
+  "version": "0.3.0",
+  "dated": "2026-11-29",
+  "status": "SPECIFICATIONS_NOT_DEPLOYED",
+  "default_paid_budget_usd": 0,
+  "agent_ids": [
+    "STRAT-01_RESEARCH_ROUTE",
+    "STRAT-02_XAI_API_INTEGRATION",
+    "STRAT-03_AI_AGI_ASI_CLAIMS",
+    "STRAT-04_IP_REVIEW",
+    "STRAT-05_PERSONAL_PRIVACY",
+    "STRAT-06_MUSIC_RIGHTS",
+    "STRAT-07_LINGUISTIC_PROVENANCE",
+    "STRAT-08_TECH_COMMUNICATIONS",
+    "STRAT-09_OUTREACH_DEDUP",
+    "STRAT-10_PROVIDER_RECEIPTS",
+    "STRAT-11_COST_SENTINEL",
+    "STRAT-12_INDEPENDENT_REVIEW"
+  ],
+  "allowed": [
+    "public_source_research",
+    "draft_text",
+    "synthetic_offline_testing"
+  ],
+  "prohibited_by_default": [
+    "outbound_send",
+    "post_to_linkedin",
+    "scrape_contacts",
+    "upload_private_materials",
+    "api_paid_request",
+    "repeat_artist_messages",
+    "claim_asi_is_operational"
+  ],
+  "checkpoints": [
+    "verified_official_route",
+    "specific_scope",
+    "rights_check",
+    "public_vs_protected_classification",
+    "signed_off_exact_message",
+    "confirm_no_secrets",
+    "record_status_and_evidence"
+  ],
+  "status_enum": [
+    "PREPARED",
+    "DRAFT",
+    "APPROVED",
+    "SENT",
+    "BOUNCED",
+    "AUTO_ACK",
+    "HUMAN_REPLY"
+  ],
+  "source_type": "official_web_evidence_and_user_project"
+}

@@ -1,0 +1,61 @@
+{
+  "version": "0.1.0",
+  "date": "2026-11-29",
+  "provider": "vidIQ connector",
+  "standalone_api": "not_configured_or_tested",
+  "sources": [
+    {
+      "video_id": "aFWjV_H4LUc",
+      "url": "https://youtu.be/aFWjV_H4LUc?si=LWk9LGD8oC_VxdOJ",
+      "title": "Ave Maria - El Sagrado Canto Templario que Toca el Alma | Canto Gregoriano Épico",
+      "caption_status": "available",
+      "caption_language": "es",
+      "caption_type": "unknown",
+      "caption_characters": 1965,
+      "timestamped_lines": 18,
+      "first_caption_start_ms": 11000,
+      "last_caption_start_ms": 303000,
+      "verification": "current connector response",
+      "rights_status": "unverified",
+      "training_allowed": false,
+      "raw_text": null
+    },
+    {
+      "video_id": "4hjgkvuKES8",
+      "url": "https://youtu.be/4hjgkvuKES8?si=hBi6A2eJ4GamgKbI",
+      "title": "Hallelujah - Lucy Thomas - (Official Music Video)",
+      "caption_status": "available_in_previous_review",
+      "caption_language": "en",
+      "verification": "previous conversation observation; not re-fetched this turn",
+      "rights_status": "unverified",
+      "training_allowed": false,
+      "raw_text": null
+    },
+    {
+      "video_id": "xU3OvYoE1rc",
+      "url": "https://youtu.be/xU3OvYoE1rc?si=SN767TGFaIpaIgIb",
+      "title": "QUE HACES",
+      "caption_status": "unavailable_in_previous_review",
+      "verification": "previous conversation observation; not retried",
+      "rights_status": "unverified",
+      "training_allowed": false,
+      "raw_text": null
+    },
+    {
+      "video_id": "8c7KOGxeY3w",
+      "url": "https://youtu.be/8c7KOGxeY3w?si=WhP_Bbgdct3Pi9QS",
+      "title": "POR EL CONTRARIO",
+      "caption_status": "unavailable_in_previous_review",
+      "verification": "previous conversation observation; not retried",
+      "rights_status": "unverified",
+      "training_allowed": false,
+      "raw_text": null
+    }
+  ],
+  "limitations": [
+    "Caption retrieval does not confer permission to store, redistribute, or train on copyrighted text.",
+    "No independent audio alignment or word-level timing was performed.",
+    "No standalone vidIQ or YouTube API credentials were created or tested.",
+    "Missing captions are not evidence of a hidden message or lack of lyrics."
+  ]
+}

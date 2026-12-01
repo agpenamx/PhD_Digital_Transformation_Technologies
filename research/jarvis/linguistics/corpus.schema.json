@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JARVIS linguistic corpus record v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "source_group",
+    "source_type",
+    "source_url",
+    "language",
+    "language_spans",
+    "raw_text",
+    "normalized_text",
+    "translation_en",
+    "transcript_kind",
+    "start_ms",
+    "end_ms",
+    "timing_precision",
+    "rights_status",
+    "training_allowed",
+    "annotation_status",
+    "variables",
+    "split"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_group": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_type": {
+      "enum": [
+        "synthetic",
+        "user_owned",
+        "licensed",
+        "public_domain",
+        "third_party_reference"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "type": "string",
+      "description": "BCP 47 tag; mul for multilingual, und for undetermined"
+    },
+    "language_spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "start_char",
+          "end_char",
+          "language"
+        ],
+        "properties": {
+          "start_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_char": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "language": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Unicode code-point offsets in raw_text; half-open ranges"
+    },
+    "raw_text": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Exact source wording when storage and training rights are established; never fill missing text from paraphrase"
+    },
+    "normalized_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "translation_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "transcript_kind": {
+      "enum": [
+        "synthetic",
+        "human_verified",
+        "creator_caption",
+        "auto_caption",
+        "asr_unverified",
+        "unknown",
+        "unavailable"
+      ]
+    },
+    "start_ms": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "end_ms": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "timing_precision": {
+      "enum": [
+        "word",
+        "segment",
+        "approximate",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "rights_status": {
+      "enum": [
+        "original_synthetic",
+        "documented_permission",
+        "verified_license",
+        "verified_public_domain",
+        "unverified",
+        "restricted"
+      ]
+    },
+    "training_allowed": {
+      "type": "boolean"
+    },
+    "annotation_status": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "adjudicated"
+      ]
+    },
+    "variables": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "register": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "speech_act": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "domain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sentiment_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "figurative_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phonemes_ipa": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pitch_hz": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "tempo_bpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "duration_ms": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "asr_confidence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "speaker_role": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "split": {
+      "enum": [
+        "demo",
+        "train",
+        "validation",
+        "test",
+        "reference_only"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "training_allowed": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rights_status": {
+            "enum": [
+              "original_synthetic",
+              "documented_permission",
+              "verified_license",
+              "verified_public_domain"
+            ]
+          },
+          "raw_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_type": {
+            "enum": [
+              "synthetic",
+              "user_owned",
+              "licensed",
+              "public_domain"
+            ]
+          },
+          "split": {
+            "enum": [
+              "demo",
+              "train",
+              "validation",
+              "test"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_type": {
+            "const": "third_party_reference"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "training_allowed": {
+            "const": false
+          },
+          "raw_text": {
+            "type": "null"
+          },
+          "split": {
+            "const": "reference_only"
+          }
+        }
+      }
+    }
+  ]
+}

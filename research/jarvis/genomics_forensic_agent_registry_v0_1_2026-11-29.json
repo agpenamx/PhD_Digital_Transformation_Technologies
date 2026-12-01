@@ -1,0 +1,57 @@
+{
+  "version": "0.1.0",
+  "date": "2026-11-29",
+  "status": "agent_specs_only_no_background_execution",
+  "approval": "Human-decider review required for deployment, data import, sharing and outreach",
+  "mode": "AI-assisted forensic research only; ASI is a future hypothesis, not a current system",
+  "agents": [
+    {
+      "id": "GNA-01",
+      "name": "Genome Reference Steward",
+      "task": "Reference genome/pangenome versioning and coordinate audit"
+    },
+    {
+      "id": "GNA-02",
+      "name": "Sequence Quality Auditor",
+      "task": "Synthetic DNA QC and bioinformatics reproducibility"
+    },
+    {
+      "id": "GNA-03",
+      "name": "Population Genetics Mathematician",
+      "task": "HWE, entropy and uncertainty assessment"
+    },
+    {
+      "id": "GNA-04",
+      "name": "Forensic Evidence Methodologist",
+      "task": "Alternative propositions, STR standards and likelihood-ratio validation"
+    },
+    {
+      "id": "GNA-05",
+      "name": "Consent and Privacy Guardian",
+      "task": "Document lawful basis, minimize data, block identification without authority"
+    },
+    {
+      "id": "GNA-06",
+      "name": "Female Interaction Narrative Analyst",
+      "task": "Analyze public relationship narratives with agency, reciprocity and consent lenses; never predict private feelings or genetics"
+    },
+    {
+      "id": "GNA-07",
+      "name": "Independent Red-Team Auditor",
+      "task": "Negative controls, counterexamples, error estimates and disagreement ledger"
+    },
+    {
+      "id": "GNA-08",
+      "name": "JARVIS Provenance Archivist",
+      "task": "Citations, source classes, reproducible hashes and change records"
+    }
+  ],
+  "guards": [
+    "Do not store or upload personal human genomes",
+    "Only synthetic sequence demonstration",
+    "No genetic sex or behavior inference from videos",
+    "No forensic casework conclusion",
+    "No live deployment without human review",
+    "No alteration of historical JARVIS material"
+  ]
+}
