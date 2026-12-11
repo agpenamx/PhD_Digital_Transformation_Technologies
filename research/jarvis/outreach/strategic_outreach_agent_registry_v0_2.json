@@ -1,0 +1,165 @@
+{
+  "version": "0.2.0",
+  "created_on": "2026-11-29",
+  "status": "defined_not_deployed",
+  "human_decider": "Alejandro González Peña",
+  "governance": "A2A-16 exact recipient + exact message + complete attachment manifest + human review before SEND",
+  "recipient_focus": "xAI/SpaceX Super Intelligence official team; Elon Musk is an intended strategic audience, not a verified direct recipient",
+  "agents": [
+    {
+      "id": "OUT-01",
+      "title": "Strategic Routing Analyst",
+      "inputs": [
+        "official organizational contacts",
+        "prior sent-mail deduplication"
+      ],
+      "outputs": [
+        "verified contact choice and source"
+      ],
+      "controls": [
+        "never guess personal contact details",
+        "avoid redundant messages"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-02",
+      "title": "AI Safety Technical Editor",
+      "inputs": [
+        "public-safe JARVIS research abstract"
+      ],
+      "outputs": [
+        "short reproducible research invitation"
+      ],
+      "controls": [
+        "separate AI reality from AGI/ASI scenarios",
+        "do not claim validated safety issues"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-03",
+      "title": "IP and Disclosure Guardian",
+      "inputs": [
+        "outgoing body and attachments",
+        "recipient unsolicited-submission policy"
+      ],
+      "outputs": [
+        "hold/release review"
+      ],
+      "controls": [
+        "no unpublished methods or source code without review",
+        "SpaceX unsolicited-ideas restriction"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-04",
+      "title": "Privacy and Consent Auditor",
+      "inputs": [
+        "outgoing packet"
+      ],
+      "outputs": [
+        "sensitivity flags"
+      ],
+      "controls": [
+        "remove genomic/health/financial data",
+        "no third-party identifiers or copyrighted lyrics"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-05",
+      "title": "Friendly Technical Communications Agent",
+      "inputs": [
+        "facts from verified sources"
+      ],
+      "outputs": [
+        "concise clear English message"
+      ],
+      "controls": [
+        "no claims of endorsements",
+        "no pressure, flattery or private intentions attributed to anyone"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-06",
+      "title": "Delivery and Transport Evidence Auditor",
+      "inputs": [
+        "draft/message ID and receipt"
+      ],
+      "outputs": [
+        "state transition ledger"
+      ],
+      "controls": [
+        "draft is not sent",
+        "sent is not delivered/read",
+        "log bounce, reply, consent distinctly"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-07",
+      "title": "Follow-up Ethics and Rate-Limit Guardian",
+      "inputs": [
+        "thread state and timestamps"
+      ],
+      "outputs": [
+        "manual followup recommendation"
+      ],
+      "controls": [
+        "no automated repeated contact",
+        "respect no-response and opt-out"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-08",
+      "title": "Independent Claims and Reproducibility Reviewer",
+      "inputs": [
+        "source citations, test cases and negative controls"
+      ],
+      "outputs": [
+        "counterexamples and uncertainty notes"
+      ],
+      "controls": [
+        "no unverified ASI claim or exaggerated evaluation"
+      ],
+      "active": false
+    },
+    {
+      "id": "OUT-09",
+      "title": "Budget and Resource Sentinel",
+      "inputs": [
+        "per-action cost proposals"
+      ],
+      "outputs": [
+        "cost/no-cost check"
+      ],
+      "controls": [
+        "US$0 default API/outreach spending ceiling",
+        "no payments or subscriptions without separate approval"
+      ],
+      "active": false
+    }
+  ],
+  "status_definitions": {
+    "PREPARED": "Files produced, no message in Gmail",
+    "DRAFT": "Saved in Gmail, not sent",
+    "REVIEWED": "Human has seen final body and attachment list",
+    "APPROVED": "Human approved exact recipient and body",
+    "SENT": "Gmail transport accepted message (not confirmation of reading)",
+    "BOUNCED": "Provider bounce received",
+    "AUTO_ACK": "Automated acknowledgement",
+    "HUMAN_REPLY": "Substantive response received",
+    "CONSENT": "Explicit external permission to disclose/submit"
+  },
+  "hard_stop": [
+    "no blind bulk outreach",
+    "no non-public genome data",
+    "no proprietary JARVIS attachments to SpaceX",
+    "no assertion of Elon Musk personal receipt",
+    "no publishing personal expenses"
+  ]
+}
